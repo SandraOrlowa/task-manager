@@ -1,4 +1,4 @@
-package com.example.demo.security;
+package com.example.demo;
 
 import com.example.demo.repository.UserRepository;
 import org.springframework.security.core.userdetails.UserDetails;
